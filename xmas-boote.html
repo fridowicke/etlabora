@@ -14,7 +14,7 @@ body{margin:0;background:#F7F6F3}
 a{color:#111111;text-decoration:none}
 a:hover{color:#666666}
 a:focus-visible{outline:1px solid #111111;outline-offset:4px}
-.process svg *{vector-effect:non-scaling-stroke}.post{width:100%;max-width:1120px;padding-block:clamp(48px,6vw,88px) clamp(64px,8vw,112px);display:flex;flex-direction:column;gap:clamp(32px,4vw,48px)}.post h1{margin:0;font-family:Castoro, 'Iowan Old Style', Georgia, serif;font-weight:400;font-size:clamp(26px,2.6vw,36px);line-height:1.15}.post p{margin:0;max-width:680px;font-size:clamp(17px,1.3vw,19px);line-height:1.7;color:#2B2B2B}.post .head{display:flex;flex-direction:column;gap:24px}.post figure{margin:0;display:flex;flex-direction:column;gap:12px}.post figcaption{font-size:14px;line-height:1.5;color:#666666}.plate{background:#C8C0B4 url(sketches/grain.webp);padding:clamp(20px,4vw,56px);display:grid;gap:clamp(20px,3.4vw,48px)}.plate.four{grid-template-columns:repeat(2,minmax(0,1fr))}.plate.one{grid-template-columns:minmax(0,1fr)}.plate.plan{justify-items:center}.plate.plan img{width:auto;max-width:100%;max-height:min(80vh,880px)}.post .note{font-size:15px;color:#666666}.plate img{display:block;width:100%;height:auto;box-shadow:0 1px 2px rgba(46,38,28,.24),0 10px 22px rgba(46,38,28,.16)}@media (max-width:720px){.plate.four{grid-template-columns:minmax(0,1fr)}}
+.process svg *{vector-effect:non-scaling-stroke}.post{width:100%;max-width:1120px;padding-block:clamp(48px,6vw,88px) clamp(64px,8vw,112px);display:flex;flex-direction:column;gap:clamp(32px,4vw,48px)}.post h1{margin:0;font-family:Castoro, 'Iowan Old Style', Georgia, serif;font-weight:400;font-size:clamp(26px,2.6vw,36px);line-height:1.15}.post p{margin:0;max-width:680px;font-size:clamp(17px,1.3vw,19px);line-height:1.7;color:#2B2B2B}.post .head{display:flex;flex-direction:column;gap:24px}.post figure{margin:0;display:flex;flex-direction:column;gap:12px}.post figcaption{font-size:14px;line-height:1.5;color:#666666}.plate{background:#C8C0B4 url(sketches/grain.webp);padding:clamp(20px,4vw,56px);display:grid;gap:clamp(20px,3.4vw,48px)}.plate.four{grid-template-columns:repeat(2,minmax(0,1fr))}.plate.one{grid-template-columns:minmax(0,1fr)}.plate.plan{justify-items:center}.plate.plan img{width:auto;max-width:100%;max-height:min(80vh,880px)}.post .note{font-size:15px;color:#666666}.stage{position:relative;aspect-ratio:3/2;padding:0;place-items:center;overflow:hidden}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}.stage.active{background:#ecebe6}.stage.active button{display:none}.stage button{font:inherit;font-size:15px;padding:12px 22px;border:1px solid #111111;background:#F7F6F3;color:#111111;cursor:pointer}.stage button:hover{background:#ffffff}.post .stage-status{position:absolute;margin:0;font-size:14px;color:#2B2B2B;pointer-events:none}@media (max-width:720px){.stage{aspect-ratio:1/1}}.plate img{display:block;width:100%;height:auto;box-shadow:0 1px 2px rgba(46,38,28,.24),0 10px 22px rgba(46,38,28,.16)}@media (max-width:720px){.plate.four{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -38,7 +38,8 @@ a:focus-visible{outline:1px solid #111111;outline-offset:4px}
 <article class="post">
 <div class="head">
 <h1>Vier Boote</h1>
-<p>Ein Entwurf für eine Gartenkapelle, 2026. Vier Boote liegen um ein Wegkreuz, jedes mit der Spitze zur Mitte. Zwei sind überdacht und werden zu kleinen Kapellen: ein Raum mit einer Bank, Licht fällt durch ein Band unter dem Dach. Die beiden anderen bleiben offen, in ihnen wächst je ein Baum.</p>
+<p class="note">Entwurf für eine Gartenkapelle von Gero Embser, 2026</p>
+<p>Vier Boote liegen um ein Wegkreuz, jedes mit der Spitze zur Mitte. Zwei sind überdacht und werden zu kleinen Kapellen: ein Raum mit einer Bank, Licht fällt durch ein Band unter dem Dach. Die beiden anderen bleiben offen, in ihnen wächst je ein Baum.</p>
 <p class="note">Frohe Weihnachten und ein gutes neues Jahr.</p>
 </div>
 <figure>
@@ -53,7 +54,15 @@ a:focus-visible{outline:1px solid #111111;outline-offset:4px}
 </div>
 <figcaption>Grundriss.</figcaption>
 </figure>
+<figure>
+<div class="plate one stage" data-model="xmas/vier-boote.glb">
+<button type="button">Modell in 3D ansehen</button>
+<p class="stage-status" aria-live="polite"></p>
+</div>
+<figcaption>Das digitale Modell des Entwurfs (2,4 MB). Ziehen dreht, Mausrad oder zwei Finger zoomen.</figcaption>
+</figure>
 </article>
+<script type="module" src="xmas/viewer.js"></script>
 
 <footer style="margin-top: auto; display: flex; flex-direction: column; gap: clamp(32px, 4vw, 56px); position: relative; z-index: 2; background: #F7F6F3; border-top: 1px solid #DCDBD7; padding-block: clamp(32px, 4vw, 48px) 28px">
 <div style="display: flex; flex-wrap: wrap; gap: 24px 64px">
